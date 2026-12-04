@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="smart pointers/smart pointers.vcxproj" Id="a5137c2a-2eb3-4918-b63e-e6ee284b7701" />
+</Solution>
